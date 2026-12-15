@@ -1,0 +1,5 @@
+# Halden Trail
+
+Order halden-order-1 (run 01a27a8f-3a3c-73a2-864c-f1e2906e5338)
+
+We sell outdoor gear online and get about 400 return and refund requests a week. We want software that reads each request, checks the order, applies our returns policy, refunds or offers credit or an exchange, asks the customer when something is missing, and passes the odd ones to my team. Any refund over our approval limit needs one of us to approve it in our team chat first. Every decision should say which part of the policy it rests on. We measure success by how many routine tickets close without my team touching them, with zero refunds that break the policy.
