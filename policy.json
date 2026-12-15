@@ -12,5 +12,17 @@
   "credit_bonus_pct": 0,
   "holiday": null,
   "signature": "Halden Trail Support",
-  "periods": []
+  "periods": [
+    {
+      "name": "change-halden-change-1",
+      "effective_from": "2026-12-14T20:00:01.080000Z",
+      "holiday": {
+        "delivered_from": "2026-11-15",
+        "delivered_to": "2026-12-31",
+        "window_days": 45
+      },
+      "credit_bonus_pct": 10,
+      "approval_limit": "150.00"
+    }
+  ]
 }
